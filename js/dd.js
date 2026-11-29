@@ -1,0 +1,3 @@
+document.querySelectorAll('.m-dd-btn').forEach(b=>b.addEventListener('click',()=>{const p=b.parentElement,o=p.classList.toggle('open');b.setAttribute('aria-expanded',o);b.querySelector('.m-dd-ic').textContent=o?'−':'+'}));
+if(matchMedia('(hover: none)').matches)document.querySelectorAll('.has-dd>a').forEach(a=>a.addEventListener('click',e=>{const p=a.parentElement;if(!p.classList.contains('dd-open')){e.preventDefault();p.classList.add('dd-open')}}));
+document.addEventListener('click',e=>document.querySelectorAll('.has-dd.dd-open').forEach(p=>{if(!p.contains(e.target))p.classList.remove('dd-open')}));
